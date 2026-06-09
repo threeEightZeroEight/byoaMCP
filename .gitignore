@@ -18,6 +18,11 @@ unpacked/
 REPORT.md
 .~*
 
+# 一次性脚本 / 旧版遗留代码（非运行必需）
+generate_report_docx.py
+agent/core.py
+agent/tools.py
+
 # IDE
 .vscode/
 .idea/
